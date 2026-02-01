@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Marion ❤️</title>
+
+<style>
+body{
+    margin:0;
+        height:100vh;
+            background:linear-gradient(135deg,#ff5f9e,#ff9a9e);
+                display:flex;
+                    justify-content:center;
+                        align-items:center;
+                            font-family:'Segoe UI',sans-serif;
+                                overflow:hidden;
+                                    color:white;
+                                        text-align:center;
+                                        }
+                                        .container{max-width:90%;}
+                                        h1,h2,p{opacity:0;animation:fadeIn 2s forwards;}
+                                        h1{animation-delay:1s;}
+                                        p{animation-delay:3.5s;font-size:1.2em;}
+                                        h2{animation-delay:6.5s;font-size:2em;}
+
+                                        @keyframes fadeIn{to{opacity:1;}}
+
+                                        .buttons{margin-top:30px;display:none;gap:20px;justify-content:center;}
+                                        button{
+                                            padding:15px 30px;
+                                                font-size:1.1em;
+                                                    border:none;
+                                                        border-radius:30px;
+                                                            cursor:pointer;
+                                                            }
+                                                            #yesBtn{background:white;color:#ff4b7d;}
+                                                            #noBtn{background:#ff4b7d;color:white;pointer-events:none;opacity:.85;}
+
+                                                            .heart{
+                                                                position:absolute;
+                                                                    bottom:-20px;
+                                                                        font-size:20px;
+                                                                            animation:floatUp 6s linear infinite;
+                                                                            }
+                                                                            @keyframes floatUp{
+                                                                                from{transform:translateY(0);opacity:1;}
+                                                                                    to{transform:translateY(-110vh);opacity:0;}
+                                                                                    }
+
+                                                                                    .confetti{
+                                                                                        position:absolute;
+                                                                                            top:-10px;
+                                                                                                width:10px;
+                                                                                                    height:10px;
+                                                                                                        animation:fall 4s linear infinite;
+                                                                                                        }
+                                                                                                        @keyframes fall{to{transform:translateY(110vh) rotate(360deg);}}
+
+                                                                                                        img{
+                                                                                                            max-width:260px;
+                                                                                                                border-radius:25px;
+                                                                                                                    box-shadow:0 15px 30px rgba(0,0,0,.3);
+                                                                                                                        margin:20px 0;
+                                                                                                                        }
+
+                                                                                                                        .ring{
+                                                                                                                            font-size:4em;
+                                                                                                                                animation:pulse 1.5s infinite;
+                                                                                                                                }
+                                                                                                                                @keyframes pulse{
+                                                                                                                                    0%{transform:scale(1);}
+                                                                                                                                        50%{transform:scale(1.2);}
+                                                                                                                                            100%{transform:scale(1);}
+                                                                                                                                            }
+
+                                                                                                                                            #start{
+                                                                                                                                                position:fixed;
+                                                                                                                                                    inset:0;
+                                                                                                                                                        background:rgba(0,0,0,.45);
+                                                                                                                                                            display:flex;
+                                                                                                                                                                justify-content:center;
+                                                                                                                                                                    align-items:center;
+                                                                                                                                                                        font-size:1.3em;
+                                                                                                                                                                            cursor:pointer;
+                                                                                                                                                                                z-index:5;
+                                                                                                                                                                                }
+                                                                                                                                                                                a.whatsapp{
+                                                                                                                                                                                    display:inline-block;
+                                                                                                                                                                                        margin-top:20px;
+                                                                                                                                                                                            padding:15px 25px;
+                                                                                                                                                                                                background:#25D366;
+                                                                                                                                                                                                    color:white;
+                                                                                                                                                                                                        text-decoration:none;
+                                                                                                                                                                                                            border-radius:30px;
+                                                                                                                                                                                                                font-weight:bold;
+                                                                                                                                                                                                                }
+                                                                                                                                                                                                                </style>
+                                                                                                                                                                                                                </head>
+
+                                                                                                                                                                                                                <body>
+
+                                                                                                                                                                                                                <div id="start" onclick="startExperience()">Tap to begin 💖</div>
+
+                                                                                                                                                                                                                <audio id="bgMusic" loop>
+                                                                                                                                                                                                                    <source src="unanifaa.mp3" type="audio/mpeg">
+                                                                                                                                                                                                                    </audio>
+
+                                                                                                                                                                                                                    <div class="container">
+                                                                                                                                                                                                                        <h1>Hey Marion ❤️</h1>
+                                                                                                                                                                                                                            <p>
+                                                                                                                                                                                                                                    Loving you feels effortless,<br>
+                                                                                                                                                                                                                                            like a song my heart already knew.
+                                                                                                                                                                                                                                                </p>
+                                                                                                                                                                                                                                                    <h2>Will you be my Valentine? 💘</h2>
+
+                                                                                                                                                                                                                                                        <div class="buttons">
+                                                                                                                                                                                                                                                                <button id="yesBtn" onclick="celebrate()">Yes 💕</button>
+                                                                                                                                                                                                                                                                        <button id="noBtn">No 🙈</button>
+                                                                                                                                                                                                                                                                            </div>
+                                                                                                                                                                                                                                                                            </div>
+
+                                                                                                                                                                                                                                                                            <script>
+                                                                                                                                                                                                                                                                            const music=document.getElementById("bgMusic");
+
+                                                                                                                                                                                                                                                                            function startExperience(){
+                                                                                                                                                                                                                                                                                music.play();
+                                                                                                                                                                                                                                                                                    document.getElementById("start").style.display="none";
+                                                                                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                                                                                    setTimeout(()=>{document.querySelector(".buttons").style.display="flex";},9000);
+
+                                                                                                                                                                                                                                                                                    // NO button runs away
+                                                                                                                                                                                                                                                                                    document.addEventListener("mousemove",(e)=>{
+                                                                                                                                                                                                                                                                                        const noBtn=document.getElementById("noBtn");
+                                                                                                                                                                                                                                                                                            const r=noBtn.getBoundingClientRect();
+                                                                                                                                                                                                                                                                                                if(e.clientX>r.left-20&&e.clientX<r.right+20&&e.clientY>r.top-20&&e.clientY<r.bottom+20){
+                                                                                                                                                                                                                                                                                                        noBtn.style.position="fixed";
+                                                                                                                                                                                                                                                                                                                noBtn.style.left=Math.random()*(window.innerWidth-120)+"px";
+                                                                                                                                                                                                                                                                                                                        noBtn.style.top=Math.random()*(window.innerHeight-60)+"px";
+                                                                                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                                                                                            });
+
+                                                                                                                                                                                                                                                                                                                            function celebrate(){
+                                                                                                                                                                                                                                                                                                                            document.body.innerHTML=`
+                                                                                                                                                                                                                                                                                                                            <div>
+                                                                                                                                                                                                                                                                                                                                <h1>🎉 SHE SAID YES 💖🎉</h1>
+                                                                                                                                                                                                                                                                                                                                    <img src="marion.jpg" alt="Marion">
+                                                                                                                                                                                                                                                                                                                                        <p class="ring">💍</p>
+                                                                                                                                                                                                                                                                                                                                            <h2>Marion & Daniel 💞</h2>
+                                                                                                                                                                                                                                                                                                                                                <p>Unanifaa… leo, kesho, na milele 💕</p>
+                                                                                                                                                                                                                                                                                                                                                    <h2>Forever starts now</h2>
+
+                                                                                                                                                                                                                                                                                                                                                        <a class="whatsapp"
+                                                                                                                                                                                                                                                                                                                                                               href="https://wa.me/?text=YES%20Daniel%20💖%20I%20choose%20you%20forever%20💍"
+                                                                                                                                                                                                                                                                                                                                                                      target="_blank">
+                                                                                                                                                                                                                                                                                                                                                                             Send YES 💬
+                                                                                                                                                                                                                                                                                                                                                                                 </a>
+                                                                                                                                                                                                                                                                                                                                                                                 </div>`;
+                                                                                                                                                                                                                                                                                                                                                                                 startConfetti();
+                                                                                                                                                                                                                                                                                                                                                                                 }
+
+                                                                                                                                                                                                                                                                                                                                                                                 function startConfetti(){
+                                                                                                                                                                                                                                                                                                                                                                                 setInterval(()=>{
+                                                                                                                                                                                                                                                                                                                                                                                     const c=document.createElement("div");
+                                                                                                                                                                                                                                                                                                                                                                                         c.className="confetti";
+                                                                                                                                                                                                                                                                                                                                                                                             c.style.left=Math.random()*100+"vw";
+                                                                                                                                                                                                                                                                                                                                                                                                 c.style.background=["#fff","#ff4b7d","#ffd1dc","#ffe066"][Math.floor(Math.random()*4)];
+                                                                                                                                                                                                                                                                                                                                                                                                     document.body.appendChild(c);
+                                                                                                                                                                                                                                                                                                                                                                                                         setTimeout(()=>c.remove(),4000);
+                                                                                                                                                                                                                                                                                                                                                                                                         },120);
+                                                                                                                                                                                                                                                                                                                                                                                                         }
+
+                                                                                                                                                                                                                                                                                                                                                                                                         // floating hearts always
+                                                                                                                                                                                                                                                                                                                                                                                                         setInterval(()=>{
+                                                                                                                                                                                                                                                                                                                                                                                                             const h=document.createElement("div");
+                                                                                                                                                                                                                                                                                                                                                                                                                 h.className="heart";
+                                                                                                                                                                                                                                                                                                                                                                                                                     h.innerHTML="❤️";
+                                                                                                                                                                                                                                                                                                                                                                                                                         h.style.left=Math.random()*100+"vw";
+                                                                                                                                                                                                                                                                                                                                                                                                                             h.style.fontSize=(15+Math.random()*20)+"px";
+                                                                                                                                                                                                                                                                                                                                                                                                                                 document.body.appendChild(h);
+                                                                                                                                                                                                                                                                                                                                                                                                                                     setTimeout(()=>h.remove(),6000);
+                                                                                                                                                                                                                                                                                                                                                                                                                                     },350);
+                                                                                                                                                                                                                                                                                                                                                                                                                                     </script>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                     </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                     </html>
